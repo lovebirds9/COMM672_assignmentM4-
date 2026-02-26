@@ -1,0 +1,122 @@
+body {
+    width: 960px;
+    max-width: 100%;
+    margin: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    line-height: 2em;
+}
+img {
+    width: 100%;
+}
+nav > ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    margin: 0;
+    padding: 0;
+
+}
+nav > ul > li >ul {
+    list-style: none;
+}
+nav ul li a {
+    color: #b3679b;
+    text-decoration: underline;
+}
+nav ul li a:active {
+    color: #222e50;
+}
+h2 {
+    background-color: #EFEFEF;
+    color: #b3679b;
+    border: 1px solid #222e50;
+    border-radius: 8px;
+    padding-left: 10px;
+    font-size: 1em;
+    font-weight: bold;
+}
+a {
+    color: #B3679B;
+}
+article {
+    width: 33%;
+    border: 1px solid #222E50;
+    border-radius: 8px;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+.feature-title {
+    font-weight: bold;
+}
+td {
+    padding: 20px;
+}
+
+tr td:first-child:not([colspan]) {
+    background-color: #f2f2f2;
+}
+.feature-container {
+    background-color: #f2f2f2;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.feature-container p:nth-of-type(1) {
+    text-align: center;
+    font-weight: bold;
+}
+
+.feature-container p:nth-of-type(2) img {
+    width: 300px;
+    border-radius: 20px;
+    
+}
+.feature-container p:nth-of-type(2) {
+    text-align: center;
+}
+.feature-container p:last-of-type {
+    text-align: right;
+}
+section.community div {
+    width: 33%;
+    border: 1px solid #222E50;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+section.community div img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.date {
+    font-weight: bold;
+}
+
+.time {
+    font-style: italic;
+}
+section.community .event-1 h3 {
+    border-top: 10px solid #7CA982;
+    padding-top: 10px;
+}
+
+section.community .event-2 h3 {
+    border-top: 10px solid #E6A563;
+    padding-top: 10px;
+}
+
+section.community .event-3 h3 {
+    border-top: 10px solid #B36793;
+    padding-top: 10px;
+}
